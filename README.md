@@ -13,7 +13,7 @@ Select which monitor you want to record.
 Choose CPU or GPU encoder.  
 Choose where you want the videos saved.  
 Change your shortcut for record and stop, default is ctrl+R. Has a generic sound play so you can tell.  
-Make fuck huge file size mp4 file.  
+Make fuck huge mp4 file.  
 
 -Why?-  
 Ubuntu screen capture doesn't record the audio, and other screen capture programs seem to have trouble when switching tabs, so I had this slop vibe coded for my personal use when recording non-steam vidya games and Godot engine stuff.  
