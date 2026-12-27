@@ -1,0 +1,6 @@
+# Compiled Python files contain the full path of the folder they were made in.
+__pycache__/
+*.pyc
+
+# Built packages. Attach these to a GitHub release instead.
+Releases/

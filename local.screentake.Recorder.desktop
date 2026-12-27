@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ScreenTake
+GenericName=Screen Recorder
+Keywords=record;screen;capture;video;gameplay;MP4;
+Comment=Record a monitor or window with computer sound to MP4
+Exec=/usr/bin/screentake
+Icon=io.github.crtsdf.screentake
+Terminal=false
+Categories=AudioVideo;Recorder;GTK;

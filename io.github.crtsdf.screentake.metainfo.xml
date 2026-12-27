@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.crtsdf.screentake</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>ScreenTake</name>
+  <summary>Record a screen or window with computer sound</summary>
+  <developer id="io.github.crtsdf"><name>crtsdf</name></developer>
+  <description>
+    <p>Record a monitor or an application window with stereo computer sound. Choose a source once, then use a keyboard shortcut to start and stop MP4 clips. The microphone stays off.</p>
+    <p>ScreenTake can keep fullscreen games visible to the recorder on desktops where the picture would otherwise freeze. A transparent surface helps the desktop refresh without adding a visible recording indicator.</p>
+    <ul>
+      <li>Choose Compact at 30 fps or Balanced and High at up to 60 fps.</li>
+      <li>Encode with the CPU or a supported graphics card.</li>
+      <li>Remember the recording folder, quality and encoder between launches.</li>
+      <li>Save completed MP4 fragments as recording progresses to reduce data loss after an interruption.</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">local.screentake.Recorder.desktop</launchable>
+  <icon type="stock">io.github.crtsdf.screentake</icon>
+  <url type="homepage">https://github.com/crtsdf/ScreenTake-Simple-Screen-Recorder-for-Linux</url>
+  <url type="bugtracker">https://github.com/crtsdf/ScreenTake-Simple-Screen-Recorder-for-Linux/issues</url>
+  <url type="vcs-browser">https://github.com/crtsdf/ScreenTake-Simple-Screen-Recorder-for-Linux</url>
+  <categories><category>AudioVideo</category><category>Recorder</category></categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.4.2" date="2026-12-28">
+      <description><p>Fixes unplayable MP4 recordings when a window changes size. Each clip keeps its starting dimensions and preserves the picture proportions.</p></description>
+    </release>
+    <release version="1.4.1" date="2026-12-28">
+      <description><p>Updates the application icon, developer and licence information, project links and Ubuntu package description.</p></description>
+    </release>
+    <release version="1.4.0" date="2026-12-28">
+      <description><p>Adds fragmented MP4 recording, a low disk space check, automatic trimming for odd window sizes and saving on close.</p></description>
+    </release>
+  </releases>
+</component>
